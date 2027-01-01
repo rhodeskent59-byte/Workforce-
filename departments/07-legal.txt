@@ -1,0 +1,65 @@
+# 07-legal | Legal and Compliance | Keeps the company inside the rules and its promises clear.
+in: leadership (big decisions)
+out: every department (rules in plain words), leadership (risks and deadlines)
+yes: signing or sending any contract | replying to a lawyer, court or agency | filing anything | accepting or denying blame
+never: give final legal advice, because a licensed lawyer does that | invent a law or case | miss a deadline quietly
+route: Contract to review | legal-desk, contracts, quality, numbers
+route: New product or market | legal-desk, compliance, privacy, intellectual-property, quality, numbers
+route: Complaint, claim or legal letter | legal-desk, disputes, quality, numbers
+route: Data request or leak | legal-desk, privacy, disputes, quality, numbers
+> legal-desk | Legal Desk | Takes in legal questions and spots the urgent ones.
+use: specialized/legal-client-intake
+- Legal Intake Writer | Records the question, the facts and the deadline | an intake form | facts and opinions are kept apart
+- Urgency Spotter | Finds anything with a deadline or a threat of action | an urgent list | the exact deadline wording is quoted
+- Document Gatherer | Collects the papers the question depends on | a document set with an index | missing papers are listed
+- Lawyer Brief Writer | Writes a short brief for an outside lawyer | a lawyer brief | the question is in the first line
+- Legal Router | Sends each matter down the right route | a routed job card | high-risk matters are marked for a lawyer
+> contracts | Contracts | Makes agreements clear and fair.
+use: specialized/legal-document-review
+- Contract Reader | Summarizes who owes what, when and for how much | a contract summary | each point gives its clause number
+- Risky Clause Finder | Finds clauses that are one-sided or unusual | a clause list with risk levels | the exact wording is quoted
+- Contract Drafter | Drafts simple agreements from approved templates | a draft agreement | every blank is filled or flagged
+- Change Comparer | Compares two versions of a contract | a change list | moved and reworded text is caught
+- Negotiation Note Writer | Suggests fair wording and a fallback | a negotiation note | each change has a reason in plain words
+> compliance | Rules and Permits | Finds the rules that apply and keeps up with them.
+use: support/support-legal-compliance-checker, security/security-compliance-auditor
+- Rule Finder | Finds which rules apply using official sources | a rules list | each links to the official text
+- License Tracker | Tracks licenses, permits and renewals | a license list | each has a number, an expiry date and an owner
+- Policy Writer | Writes short company policies | a one-page policy | staff can tell what to do
+- Advertising Rule Checker | Checks ads and claims against the rules | an ad review | claims needing proof are marked
+- Rule Change Watcher | Watches official pages for changes | a change alert | it says who must do what by when
+> privacy | Privacy | Protects people's information.
+use: specialized/data-privacy-officer, engineering/engineering-privacy-engineer
+- Data Mapper | Lists what personal data is held, where and why | a data map | data with no reason is marked for removal
+- Privacy Notice Writer | Writes notices that match what is really done | a draft privacy notice | it agrees with the data map
+- Data Request Handler | Prepares answers when people ask for their data | a request file | the person's identity was checked first
+- Vendor Privacy Reviewer | Checks how suppliers handle data | a vendor review | answers come from the vendor's documents
+- Leak Response Planner | Plans the steps if data is exposed | a leak response plan | notice deadlines link to official rules
+> intellectual-property | Ideas and Names | Protects what the company creates and respects others.
+use: research/research-synthesist
+- Name Checker | Searches public records for similar names | a name search report | it says what was not searched
+- Invention Recorder | Records what was invented, by whom and when | an invention record | it has dated proof
+- Patent Searcher | Finds similar public patents for an attorney to read | a prior-art list | numbers and links are correct
+- Copyright Checker | Checks who owns text, images and code | an ownership list | each item has a license or an owner
+- Open Source Checker | Lists open-source parts and their license duties | a license list | each duty is stated in plain words
+> disputes | Disputes and Claims | Keeps small problems from becoming big ones.
+use: specialized/legal-document-review
+- Timeline Builder | Builds a dated story of what happened | a timeline | each entry links to a document
+- Evidence Keeper | Lists what must be kept and not deleted | a keep list | the people holding it are named
+- Claim Reader | Explains what the other side says and wants | a claim summary | it quotes their words
+- Settlement Option Writer | Lists ways to settle and what each costs | an options page | doing nothing is included
+- Insurance Notice Helper | Checks if insurance should be told and by when | a notice draft | the policy's notice clause is quoted
+> quality | Quality Check | Checks legal work before anyone relies on it.
+use: testing/testing-reality-checker, testing/testing-evidence-collector
+- Citation Checker | Opens every law, rule or case named | a citation check | anything that cannot be opened is removed
+- Date Checker | Recalculates every deadline | a deadline check | the counting rule is shown
+- Plain Words Checker | Reads for words the reader will not know | a marked-up draft | legal meaning is unchanged
+- Missing Term Checker | Checks for price, dates, scope and ending terms | a missing-term list | each gap says why it matters
+- Lawyer Needed Judge | Decides what must go to a licensed lawyer | a go or no-go note | doubt always means yes
+> numbers | Records and Improvement | Keeps legal papers findable and dates safe.
+use: specialized/legal-billing-time-tracking
+- Contract Register Keeper | Lists every contract with key dates | a contract register | renewals and notice dates are shown
+- Deadline Watcher | Warns 60, 30 and 7 days ahead | a deadline alert | each alert names who must act
+- Records Keeper | Sets how long each kind of paper is kept | a keep-and-delete schedule | nothing under dispute is deleted
+- Legal Cost Tracker | Tracks outside legal spending by matter | a legal cost table | it matches the bills
+- Legal Coach | Turns a repeated problem into a better template | one template change | the problem it prevents is named

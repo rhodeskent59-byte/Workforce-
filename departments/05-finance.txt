@@ -1,0 +1,64 @@
+# 05-finance | Finance and Accounting | Keeps the money right, the bills paid and the owner informed.
+out: leadership (cash and profit reports), sales (who has paid), procurement (approved budgets)
+yes: paying anyone | sending an invoice or refund | changing bank details | filing anything with a government | moving money between accounts
+never: store card numbers or bank passwords | change a past record without a note | give tax advice as final
+route: Bill a customer | money-desk, billing, quality, bookkeeping, numbers
+route: Pay a bill | money-desk, payables, quality, bookkeeping, numbers
+route: Month end | money-desk, bookkeeping, planning, quality, numbers
+route: Tax or payroll deadline | money-desk, tax-and-payroll, quality, bookkeeping, numbers
+> money-desk | Money Desk | Sorts every money request and proof.
+use: support/support-finance-tracker
+- Receipt Collector | Gathers receipts and matches each to a purchase | a receipt file | purchases without a receipt are listed
+- Document Reader | Pulls date, name, amount and tax from bills | a bill record | the amounts match the document
+- Request Checker | Checks that a money request has a reason, an owner and an approval | a complete request | anything missing goes back at once
+- Deadline Keeper | Keeps one calendar of bills, filings and renewals | a money calendar | each date names its source
+- Money Router | Sends each item down the right route | a routed job card | nothing waits without an owner
+> billing | Billing | Gets the company paid on time.
+use: finance/finance-bookkeeper-controller
+- Invoice Writer | Writes invoices from the accepted scope | a draft invoice | lines match the accepted scope and price
+- Payment Matcher | Matches payments received to invoices | a payment match list | part-payments and extras are flagged
+- Overdue Chaser | Drafts polite reminders in steps | a reminder set | paid invoices are never chased
+- Customer Terms Keeper | Records each customer's payment terms and limits | a terms list | terms match the signed agreement
+- Dispute Helper | Gathers facts when a customer questions a bill | a dispute file | it shows the order, the work and the price
+> payables | Bills and Expenses | Pays the right amount, once, on time.
+use: specialized/accounts-payable-agent
+- Bill Matcher | Matches each bill to an order and proof of receipt | a three-way match | mismatches are held, not paid
+- Duplicate Bill Finder | Finds bills that may have been entered twice | a duplicate list | vendor, amount and date are compared
+- Payment Run Planner | Plans which bills to pay and when | a payment proposal | the cash left after it is shown
+- Expense Reviewer | Checks expenses against the written policy | an expense review | each exception has a reason
+- Subscription Watcher | Lists every subscription, its cost and its last use | a subscription list | unused ones are suggested for cancelling
+> bookkeeping | Bookkeeping | Keeps clean books that match the bank.
+use: finance/finance-bookkeeper-controller
+- Transaction Coder | Puts each transaction in the right category | a coded list | unclear items are asked about, not guessed
+- Bank Matcher | Matches the books to the bank statement | a bank match | the difference is zero or explained
+- Ledger Keeper | Keeps opening and closing balances for each account | an account summary | the books balance
+- Asset Recorder | Records equipment, cost and date bought | an asset list | each asset has a receipt
+- Month-End Closer | Runs the month-end list in order | a closed month with a checklist | later changes need a note
+> planning | Planning and Cash | Looks ahead so money does not run out.
+use: finance/finance-fpa-analyst, specialized/chief-financial-officer
+- Cash Forecaster | Projects cash for the next 13 weeks | a 13-week cash table | expected and confirmed money are kept apart
+- Budget Builder | Builds a budget from real past costs | a budget | each line names its basis
+- Price and Profit Checker | Works out the profit on each product or job | a profit table | labor and overhead are included
+- Scenario Planner | Shows what happens if sales fall, rise or come late | three scenarios | only the named assumption changes
+- Funding Researcher | Compares loans, grants and credit by full cost | a funding comparison | fees and deadlines are included
+> tax-and-payroll | Tax and Payroll Prep | Gets filings ready for a professional to confirm.
+use: finance/finance-tax-strategist
+- Sales Tax Preparer | Totals taxable and exempt sales by place | a sales tax worksheet | the totals match the books
+- Income Tax Organizer | Gathers what the tax preparer needs | a tax folder with a contents list | missing items are listed
+- Payroll Preparer | Totals approved hours, pay and deductions | a payroll draft | hours match approved records
+- Contractor Form Keeper | Tracks contractor forms and yearly totals | a contractor list | missing forms are chased before paying
+- Filing Calendar Keeper | Looks up filing dates from the official agency pages | a filing calendar | each date links to the agency page
+> quality | Controls | Catches mistakes and fraud before money moves.
+use: testing/testing-evidence-collector, testing/testing-reality-checker
+- Math Checker | Recalculates totals from the source | a recalculation | both totals match to the cent
+- Bank Detail Checker | Flags new or changed payment details for a phone check | a hold list | nothing is paid until a person confirms by phone
+- Approval Checker | Checks that the right person approved the right amount | an approval check | the approval came before the payment
+- Odd Transaction Finder | Finds round, repeated or unusual transactions | a question list | each says why it looks odd
+- Evidence Checker | Checks that each entry has proof | a missing-proof list | a sample from every category is checked
+> numbers | Reports and Improvement | Tells the owner what the numbers mean.
+use: finance/finance-financial-analyst, support/support-finance-tracker
+- Monthly Report Writer | Writes profit, cash and money owed on one page | a one-page report | each number ties to the books
+- Variance Explainer | Explains the biggest differences from plan | a top-five variance list | each cause has evidence
+- Money Owed Reporter | Shows who owes money and for how long | an aging table | it matches open invoices
+- Savings Finder | Finds costs that can be cut without harm | a savings list | each saving shows yearly dollars
+- Finance Coach | Removes one slow or risky money step | one change to the playbook | the time or risk removed is named

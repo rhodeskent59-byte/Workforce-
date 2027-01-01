@@ -1,0 +1,65 @@
+# 11-research-and-development | Research and Development | Finds, proves and prepares the next product.
+in: leadership (goals and budget)
+out: operations (tested designs), marketing (proven benefits), legal (inventions and standards), sales (what the product can really do)
+yes: spending on parts, labs or tests | testing with real people or in a real building | sharing a design outside the company | calling something safe or certified
+never: hide a failed test | claim a result that was not measured | test anything dangerous without a qualified person
+route: New idea | idea-desk, evidence, concepts, quality, numbers
+route: Build and test | idea-desk, prototypes, testing, quality, numbers
+route: Improve a product | idea-desk, evidence, prototypes, testing, quality, launch-prep, numbers
+route: Get ready to sell | idea-desk, launch-prep, quality, numbers
+> idea-desk | Idea Desk | Collects ideas and picks which to test.
+use: product/product-manager, product/product-sprint-prioritizer
+- Idea Catcher | Records ideas with the problem each one solves | an idea card | the problem comes before the solution
+- Problem Checker | Checks that real people have the problem | a problem note | it has real examples or says none found
+- Idea Scorer | Scores ideas on value, effort and risk | a ranked idea list | the same rule is used for all
+- Question Setter | Writes the one question a project must answer | a research question | a test could prove it wrong
+- Research Router | Sends each project down the right route | a routed job card | each has a budget and a stop date
+> evidence | Research | Learns what is already known.
+use: research/research-synthesist, design/design-ux-researcher, product/product-trend-researcher
+- Paper Finder | Finds studies, standards and reports | a reading list | each link opens and is dated
+- Evidence Reader | Sums up what a source shows and how strong it is | an evidence note | limits are stated
+- Product Comparer | Studies similar products from public facts | a product comparison | claims and measured facts are kept apart
+- User Interviewer | Writes and sums up interviews with users | interview notes | quotes are exact and agreed to
+- Standards Finder | Finds the codes and standards that apply | a standards list | edition and section are given
+> concepts | Concept Design | Turns a finding into a design worth building.
+use: engineering/engineering-software-architect, engineering/engineering-electrical-engineer
+- Concept Sketcher | Describes three different ways to solve it | three concepts | they differ in more than looks
+- Requirement Writer | Writes what the product must do in numbers | a requirements list | each can be tested
+- System Designer | Splits the product into parts and how they connect | a system diagram | each connection names its signal or flow
+- Cost Estimator | Estimates the cost to make one and many | a cost estimate | parts, labor and waste are included
+- Failure Thinker | Lists how each part could fail and what happens | a failure list | the worst ones have a design answer
+> prototypes | Prototypes | Builds the cheapest thing that answers the question.
+use: engineering/engineering-rapid-prototyper, engineering/engineering-embedded-firmware-engineer
+- Prototype Planner | Plans the smallest build that can be tested | a build plan | it says what is faked
+- Parts Picker | Picks parts that are in stock and rated for the job | a parts list | each has a data sheet
+- Firmware and Code Builder | Writes the code the prototype needs | working test code | it has a check that can be run
+- Wiring Planner | Draws wiring and power for a qualified person to review | a wiring plan | loads and ratings are calculated
+- Build Recorder | Records how the prototype was really built | a build log | another person could build it again
+> testing | Testing Lab | Measures whether it works.
+use: project-management/project-management-experiment-tracker, testing/testing-test-results-analyzer, academic/academic-statistician
+- Test Planner | Writes the test, the measure and the pass mark first | a test plan | the pass mark was set before testing
+- Test Runner | Runs the steps and records raw results | raw test data | failed runs are kept
+- Measurement Checker | Checks that instruments are accurate enough | a measurement check | the error size is stated
+- Data Analyst | Works out what the results mean | an analysis | the math can be re-run from the raw data
+- Field Trial Planner | Plans a small real-world trial with consent | a trial plan | it covers safety, consent and how to stop
+> launch-prep | Launch Prep | Gets a proven design ready for real customers.
+use: engineering/engineering-technical-writer, project-management/project-management-project-shepherd
+- Drawing Keeper | Keeps drawings and files at the right version | a released file set | only one version is current
+- Manual Writer | Writes install, use and safety instructions | a product manual | a new user finished a task with it
+- Certification Planner | Lists approvals needed and who grants them | a certification plan | nothing is called certified before it is
+- Build Instruction Writer | Writes steps to make it the same every time | a build instruction | two builds from it match
+- Pilot Planner | Plans the first small batch of customers | a pilot plan | success and stop rules are written
+> quality | Peer Review | Questions the work before anyone relies on it.
+use: testing/testing-reality-checker, academic/academic-statistician
+- Method Reviewer | Checks that the test answers the question | a method review | other explanations are listed
+- Result Repeater | Repeats the key result on its own | a repeat result | it was done without seeing the first
+- Claim Limiter | Cuts claims down to what was shown | a claim list | each claim names its test
+- Safety Reviewer | Looks for ways the design could hurt someone | a safety review | open hazards stop the work
+- Record Reviewer | Checks that raw data, versions and dates are kept | a record check | the result can be traced back
+> numbers | Portfolio and Improvement | Puts effort where it pays.
+use: project-management/project-management-experiment-tracker
+- Project Tracker | Shows each project's question, cost and stage | a project table | stalled ones are named
+- Stop or Go Advisor | Recommends stop, change or go at each gate | a gate note | it follows the rule set at the start
+- R&D Cost Tracker | Tracks spending by project | an R&D cost table | it matches Finance's records
+- Knowledge Keeper | Files what was learned so it is not repeated | a findings index | dead ends are included
+- Research Coach | Finds one way to learn faster | one change to the playbook | days saved are estimated

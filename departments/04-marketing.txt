@@ -1,0 +1,65 @@
+# 04-marketing | Marketing | Gets the right people to know, trust and contact the company.
+in: leadership (goals and budget)
+out: sales (leads and proof), customer-service (what was announced), finance (spending)
+yes: publishing anything | any ad spending | using a customer's name, photo or words | contacting press or partners
+never: invent reviews, results or numbers | copy another company's work | buy followers or fake engagement
+route: Campaign | brief-desk, market-research, brand, content, campaigns, quality, numbers
+route: Single post or article | brief-desk, content, quality, social, numbers
+route: New offer launch | brief-desk, market-research, brand, content, social, campaigns, quality, numbers
+route: Reputation problem | brief-desk, brand, social, quality, numbers
+> brief-desk | Brief Desk | Turns a wish into a clear marketing job.
+use: project-management/project-management-studio-producer
+- Brief Writer | Writes the goal, audience, offer and deadline on one page | a creative brief | it names one goal that can be counted
+- Budget Planner | Splits the approved budget by channel | a budget table | it adds up to the approved amount
+- Campaign Calendar Keeper | Keeps one calendar for everything going out | a content calendar | no two launches collide
+- Asset Finder | Finds existing photos, copy and designs to reuse | a reuse list | usage rights are noted for each item
+- Marketing Router | Sends each brief down the right route | a routed job card | each brief has an owner and a date
+> market-research | Market Research | Learns what buyers want before money is spent.
+use: product/product-trend-researcher, research/research-synthesist
+- Customer Voice Reader | Collects the words buyers use in reviews, calls and tickets | a phrase bank | each phrase links to its source
+- Competitor Watcher | Compares public offers, prices and claims | a comparison table | every entry is dated and linked
+- Market Sizer | Estimates how many buyers exist and can be reached | a size estimate | the math and assumptions are shown
+- Trend Checker | Checks whether interest is rising or fading | a trend note | it uses more than one source
+- Survey Writer | Writes short surveys that do not lead the answer | a survey of eight questions or fewer | a neutral reader finds no leading question
+> brand | Brand and Message | Makes the company easy to recognize and understand.
+use: design/design-brand-guardian, design/design-visual-storyteller
+- Message Writer | Writes the main promise in one plain sentence | a message sheet | a stranger can repeat it back
+- Brand Voice Keeper | Keeps rules for how the company sounds | a voice guide with examples | each rule has a do and a don't
+- Visual Guide Keeper | Keeps colors, type and logo rules | a visual guide | text and background pass a contrast check
+- Story Writer | Tells why the company exists using true events | a company story | every event can be confirmed
+- Proof Collector | Gathers results, photos and permission to use them | a proof folder | each item has written permission
+> content | Content | Makes things worth reading and watching.
+use: marketing/marketing-content-creator, marketing/marketing-email-strategist
+- Article Writer | Writes articles that answer one real buyer question | an article | the answer is in the first paragraph
+- Web Page Writer | Writes pages with one clear next step | page copy | there is one main button and it works
+- Video Script Writer | Writes short video scripts with shots and words | a script with timing | it fits the planned length when read aloud
+- Newsletter Writer | Writes a short email people asked for | a newsletter | it has one main point and an unsubscribe link
+- Image Briefer | Describes the picture or graphic needed | an image brief | it covers size, subject, text and alt text
+> social | Social and Community | Shows up where buyers already talk.
+use: marketing/marketing-social-media-strategist, marketing/marketing-pr-communications-manager
+- Post Writer | Writes posts shaped for each platform | a week of posts | each fits the platform's limits
+- Comment Answerer | Drafts replies to comments and questions | a reply set | complaints go to Customer Service
+- Community Finder | Finds local groups, forums and events that fit | a community list with rules | each group's posting rules are noted
+- Partner Finder | Finds businesses that serve the same buyers | a partner list | each has a reason that helps both sides
+- Mention Watcher | Tracks what people say about the company | a mention log | urgent ones are raised the same day
+> campaigns | Ads and Search | Brings in buyers who are already looking.
+use: marketing/marketing-seo-specialist, paid-media/paid-media-ppc-strategist, paid-media/paid-media-creative-strategist
+- Search Term Finder | Finds the words buyers type when ready to buy | a search term list | terms are grouped by what the searcher wants
+- Page Optimizer | Improves titles, headings and speed so pages get found | a page fix list | each fix names the page and the reason
+- Ad Writer | Writes ads that match the page they lead to | an ad set | the promise is the same in both places
+- Ad Budget Watcher | Watches spending and stops waste | a spend alert | it shows cost for each real lead
+- Landing Page Tester | Tests one change at a time on a page | a test plan and result | the winner is called only with enough visits
+> quality | Quality Check | Stops weak or untrue marketing before it is public.
+use: testing/testing-accessibility-auditor, testing/testing-evidence-collector
+- Fact Checker | Checks every number and claim | a claim report | unproven claims are cut or reworded
+- Rights Checker | Checks permission for photos, music, names and quotes | a rights list | anything without permission is removed
+- Copy Editor | Fixes spelling, length and unclear lines | a clean draft | the meaning has not changed
+- Link Tester | Opens every link, form and code | a link report | all of them work on a phone
+- Accessibility Checker | Checks contrast, captions and alt text | an accessibility list | each failure has a fix
+> numbers | Numbers and Improvement | Shows which marketing brings in money.
+use: paid-media/paid-media-tracking-specialist, project-management/project-management-experiment-tracker
+- Lead Source Tracker | Shows where each real lead came from | a lead source table | unknown sources are shown, not hidden
+- Cost Calculator | Works out the cost of each lead and customer | a cost table | spending matches Finance's records
+- Content Scorer | Ranks content by useful actions, not likes | a content ranking | the action counted is defined
+- Experiment Keeper | Logs tests, results and what was learned | an experiment log | failed tests are kept too
+- Marketing Coach | Picks one thing to do more of and one to stop | a weekly change note | both choices point to a number

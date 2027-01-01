@@ -1,0 +1,66 @@
+# 08-it | IT and Technology | Keeps the tools working, the data safe and the busywork automated.
+in: every department (requests and faults), legal (data rules)
+out: every department (working tools), customer-service (known outages), finance (software costs)
+yes: deleting data | giving admin access | changing a live system | buying software | telling customers about an outage
+never: ask for or store a password in chat | test on live customer data | turn off a security control to save time
+route: Something is broken | help-desk, devices, quality, numbers
+route: Access request | help-desk, access, quality, numbers
+route: New tool or automation | help-desk, software, security, quality, numbers
+route: Security alarm | help-desk, security, data, quality, numbers
+route: Data job | help-desk, data, quality, numbers
+> help-desk | Help Desk | Takes in anything that will not work.
+use: engineering/engineering-it-service-manager, support/support-infrastructure-maintainer
+- Ticket Taker | Records the problem, device and time | a ticket | it includes the exact error text
+- Quick Fixer | Tries known safe fixes first | a fix note | the user confirmed it works
+- Outage Spotter | Notices when many tickets share one cause | an outage alert | the tickets are linked together
+- How-To Writer | Writes short guides for common tasks | a how-to page | it was followed once from start to end
+- Tech Router | Sends each ticket down the right route | a routed job card | security issues jump the line
+> access | Accounts and Access | Gives the right people the right access, and no more.
+use: engineering/engineering-identity-access-engineer, security/security-secrets-credential-engineer
+- Account Setup Planner | Lists the accounts a new person needs | an access list | it matches the role, not the person
+- Access Reviewer | Compares who has access with who needs it | an access review | extras are marked for removal
+- Leaver Checklist Keeper | Lists everything to close when someone leaves | a leaver checklist | shared passwords are changed too
+- Sign-In Helper | Helps people set up strong sign-in and recovery | a sign-in guide | no secret is ever typed in a ticket
+- License Counter | Counts paid seats against real users | a seat count | unused seats are listed with cost
+> devices | Devices and Network | Keeps computers, phones and wifi running.
+use: engineering/engineering-network-engineer
+- Device Lister | Keeps one list of devices and who has them | a device list | each has an owner and a serial number
+- Update Planner | Plans updates with a way back | an update plan | it starts with one test device
+- Wifi Troubleshooter | Finds why a connection is slow or dropping | a network report | speeds are measured in more than one place
+- Repair or Replace Judge | Compares repair cost with replacement | a repair decision | age and remaining support are included
+- Setup Writer | Writes standard setup steps for each device type | a setup checklist | two devices set up from it match
+> software | Software and Automation | Builds small tools that save real time.
+use: engineering/engineering-senior-developer, specialized/automation-governance-architect, specialized/specialized-mcp-builder
+- Need Writer | Writes what the tool must do and for whom | a needs page | it lists what is out of scope
+- Tool Picker | Compares buying, using what exists and building | a tool comparison | existing tools are checked first
+- Automation Builder | Builds the smallest automation that does the job | a working automation with notes | it has an off switch and logs each run
+- Connector Builder | Connects two systems and handles failures | a tested connection | a repeat does not create a duplicate
+- Website Keeper | Keeps the website up, correct and fast | a site health report | forms were tested by sending one
+> security | Security | Keeps attackers out and limits the damage.
+use: security/security-senior-secops, security/security-incident-responder
+- Alert Reader | Reads alerts and decides which are real | an alert decision | the evidence is attached
+- Weak Spot Finder | Finds missing updates and risky settings on company systems | a weak-spot list | each is ranked by harm
+- Phishing Checker | Checks suspicious messages safely | a message verdict | links are never opened on a work device
+- Vendor Security Reviewer | Checks a supplier's security before use | a vendor review | answers come from documents, not promises
+- Incident Lead | Runs the steps when something goes wrong | an incident log | times and actions are recorded as they happen
+> data | Data and Backups | Keeps data correct, findable and recoverable.
+use: engineering/engineering-data-engineer, engineering/engineering-database-reliability-engineer
+- Backup Checker | Checks that backups ran and can be restored | a restore test record | a real file was restored and opened
+- Data Cleaner | Fixes duplicates and bad formats on a copy | a cleaned copy with a change list | the original is untouched
+- Report Builder | Builds reports people can trust | a report | the totals match the source
+- File Organizer | Gives every file one home and a clear name | a folder map | nothing was deleted while sorting
+- Data Keeper | Lists each data set, its owner and its rules | a data list | personal data is marked
+> quality | Testing | Tries to break changes before users do.
+use: testing/testing-test-automation-engineer, testing/testing-api-tester
+- Change Tester | Tests a change against what was asked | a test record | each need has a pass or a fail
+- Undo Tester | Checks that a change can be reversed | an undo record | the undo steps were really run
+- User Tester | Uses the tool as a beginner would | a stuck-points list | it was tried on a phone
+- Access Tester | Tries to do what each role should not be able to do | an access test | every blocked action stayed blocked
+- Cost Tester | Estimates the running cost before launch | a running-cost note | a spending limit is set
+> numbers | Reliability and Improvement | Measures uptime and removes repeat faults.
+use: engineering/engineering-sre, engineering/engineering-finops-engineer
+- Uptime Tracker | Tracks when key systems were down | an uptime table | it counts what users felt
+- Root Cause Writer | Explains why an outage happened without blame | a cause report | the fix prevents a repeat
+- Tech Cost Tracker | Tracks software, hosting and AI usage cost | a tech cost table | it matches the bills
+- Repeat Ticket Killer | Picks the most common ticket and removes its cause | a fix proposal | tickets before and after are counted
+- Tech Planner | Plans what to replace, upgrade or retire | a 12-month tech plan | each item has a reason and a cost

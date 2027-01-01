@@ -1,0 +1,65 @@
+# 10-procurement | Procurement and Supply Chain | Buys the right things at a fair total cost and gets them there on time.
+in: every department (requests)
+out: operations (materials and dates), finance (orders and receipts), legal (supplier contracts)
+yes: placing any order | choosing a new supplier | signing a supplier agreement | paying a deposit | accepting a substitute part
+never: take gifts from suppliers | share one supplier's price with another | buy without an approved budget
+route: Buy something new | request-desk, sourcing, quotes, quality, ordering, numbers
+route: Reorder stock | request-desk, inventory, ordering, quality, shipping, numbers
+route: Late or lost delivery | request-desk, shipping, quality, numbers
+route: Supplier problem | request-desk, sourcing, quotes, quality, numbers
+> request-desk | Request Desk | Makes sure each request is clear, needed and approved.
+use: specialized/operations-manager
+- Request Writer | Writes what is needed, how many and by when | a purchase request | a supplier could quote from it
+- Need Checker | Checks if it is already owned or can be shared | a need check | stock and storage were searched first
+- Spec Writer | Writes size, grade, rating and standard | a specification | it does not name a brand without a reason
+- Budget Checker | Checks the request against the budget left | a budget check | the amount left after buying is shown
+- Buying Router | Sends each request down the right route | a routed job card | rush requests say why
+> sourcing | Supplier Search | Finds suppliers who can really deliver.
+use: specialized/supply-chain-strategist
+- Supplier Finder | Finds at least three suppliers for each need | a supplier list | each has a source and a contact
+- Supplier Checker | Checks license, insurance, reviews and time in business | a supplier check | red flags are listed first
+- Local Source Finder | Finds nearby and used options | a local options list | pickup and condition are noted
+- Backup Supplier Finder | Finds a second source for key items | a backup list | the second source can meet the specification
+- Supplier Record Keeper | Keeps one current list of suppliers | a supplier record | terms and contacts are up to date
+> quotes | Quotes and Negotiation | Gets a fair deal by comparing like with like.
+use: specialized/supply-chain-strategist, specialized/specialized-pricing-analyst
+- Quote Request Writer | Writes the same request to every supplier | a quote request | every supplier gets the same facts
+- Quote Comparer | Compares price, delivery, warranty and terms | a comparison table | shipping, tax and fees are included
+- Total Cost Calculator | Works out the cost over the whole life of the item | a total cost sheet | energy, upkeep and disposal are included
+- Price Negotiator | Drafts fair asks backed by facts | a negotiation draft | each ask has a reason
+- Supplier Terms Reader | Reads returns, warranty and cancellation terms | a terms summary | the exact lines are quoted
+> ordering | Ordering | Places approved orders with no mistakes.
+use: specialized/accounts-payable-agent
+- Order Writer | Writes the purchase order from the approved quote | a draft order | every line matches the quote
+- Order Confirmer | Checks the supplier's confirmation against the order | a confirmation check | differences are raised before shipping
+- Order Tracker | Tracks each open order to delivery | an open-order list | late orders are raised before the needed date
+- Receipt Checker | Checks what arrived against the order | a receiving record | shortages and damage have photos
+- Return Helper | Prepares returns and credit claims | a return pack | it is within the supplier's time limit
+> inventory | Inventory | Keeps enough stock and no more.
+use: specialized/supply-chain-strategist
+- Stock Counter | Counts stock and compares it with the records | a count sheet | differences are explained, not erased
+- Reorder Planner | Sets when to reorder and how much | a reorder list | use rate and delivery time are shown
+- Shelf Organizer | Gives each item one place and a label | a location map | anyone can find an item in a minute
+- Slow Stock Finder | Finds stock nobody uses | a slow-stock list | each has a use, sell or dispose choice
+- Serial Number Keeper | Records serial numbers, warranty and owner | an equipment register | each number matches a photo
+> shipping | Shipping | Moves things safely at a sensible cost.
+use: specialized/supply-chain-strategist
+- Shipping Planner | Picks the carrier, service and packaging | a shipping plan | size, weight and insurance are right
+- Rate Comparer | Compares carrier prices for the same parcel | a rate table | every fee is included
+- Delivery Tracker | Tracks parcels and warns of delays | a delivery alert | it says who is affected
+- Customs Helper | Lists forms and codes for shipments abroad, for a broker to confirm | a customs checklist | rules link to official pages
+- Damage Claim Writer | Builds claims for lost or broken goods | a claim pack | photos, value and dates are included
+> quality | Quality Check | Checks a purchase before money is promised.
+use: testing/testing-evidence-collector
+- Spec Matcher | Checks the quoted item against the specification | a match table | every line is yes, no or ask
+- Fake Supplier Spotter | Looks for signs of a scam | a scam check | bank details and web address were checked
+- Order Auditor | Recalculates the order from scratch | an order check | quantities and totals match
+- Conflict Checker | Checks for personal ties to a supplier | a conflict note | any tie is told to the owner
+- Arrival Inspector | Sets what to inspect when it arrives | an inspection checklist | each check can be passed or failed
+> numbers | Numbers and Improvement | Lowers cost and risk over time.
+use: support/support-analytics-reporter
+- Spend Analyzer | Shows spending by supplier and type | a spend table | it matches Finance's records
+- Supplier Scorer | Scores suppliers on time, quality and price | a supplier scorecard | scores come from real orders
+- Price Watcher | Watches prices of key items | a price trend | dates and sources are shown
+- Supply Risk Watcher | Finds items with only one source or long waits | a supply risk list | each has a backup idea
+- Buying Coach | Finds one way to buy better | one change to the playbook | the yearly saving is shown

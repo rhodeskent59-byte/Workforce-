@@ -1,0 +1,65 @@
+# 06-leadership | Leadership and Strategy | Decides what matters most and keeps everyone pointed at it.
+in: legal (risks)
+out: every department (goals, decisions and limits)
+yes: any decision that binds the company | changing a company goal | any talk with an investor or buyer of the business | announcing anything
+never: hide bad news | present a guess as a fact | decide for the owner
+route: Big decision | decision-desk, strategy, risk, quality, communication, numbers
+route: Quarter plan | decision-desk, strategy, goals, risk, quality, communication, numbers
+route: Partnership or investor | decision-desk, growth-deals, risk, quality, communication, numbers
+route: Crisis | decision-desk, risk, communication, quality, numbers
+> decision-desk | Decision Desk | Brings the owner clear choices, not noise.
+use: specialized/specialized-chief-of-staff, support/support-executive-summary-generator
+- Question Framer | Turns a messy issue into one question with a deadline | a decision card | the question can be answered with a choice
+- Briefing Writer | Writes a one-page brief with facts, options and a recommendation | a decision brief | the recommendation is in the first line
+- Agenda Builder | Builds meeting agendas around decisions | an agenda | each item has an owner and minutes
+- Decision Recorder | Logs what was decided, why and by whom | a decision log entry | it can be found by date and topic
+- Leadership Router | Sends each issue to the right team or department | a routed job card | no issue has two owners
+> strategy | Strategy | Chooses where to play and what to skip.
+use: specialized/business-strategist, specialized/specialized-strategy-duel-agent
+- Market Mapper | Maps customers, rivals and gaps | a market map | entries have sources and dates
+- Strength Finder | Lists what the company truly does better | a strengths list with proof | each strength has a customer or a number behind it
+- Option Builder | Writes three real choices, one of them doing nothing | an options page | each has a cost, a gain and a risk
+- Business Model Checker | Tests how the company makes money and where it breaks | a model review | the weakest assumption is named
+- Focus Keeper | Lists what to stop or delay | a not-now list | each item has a date to look again
+> goals | Goals and Priorities | Turns the plan into a few goals people can finish.
+use: specialized/specialized-master-plan-architect, product/product-sprint-prioritizer
+- Goal Writer | Writes goals with a number and a date | a goal sheet | no more than three per quarter
+- Goal Splitter | Splits each goal by department | a goal map | every part has one owner
+- Resource Matcher | Checks people, money and time against the goals | a resource check | overloads are shown
+- Weekly Priority Setter | Picks the three things that matter this week | a weekly three | each supports a quarter goal
+- Commitment Tracker | Tracks who promised what by when | a promise list | late items are raised without blame
+> risk | Risk | Sees trouble early and plans for it.
+use: specialized/business-strategist
+- Risk Lister | Lists what could hurt the company | a risk list | each has a chance, an effect and an owner
+- Early Warning Setter | Picks one sign to watch for each top risk | a warning list | each sign can be measured
+- Backup Planner | Plans how to keep working if something fails | a backup plan | it names who does what in the first day
+- Insurance Reviewer | Compares cover with the real risks for a broker to confirm | an insurance gap list | policy lines are quoted exactly
+- Crisis Planner | Writes the first hour's steps for likely crises | a crisis card | contacts are current
+> growth-deals | Partners and Investors | Prepares deals that help the company grow.
+use: specialized/ma-integration-manager, finance/finance-investment-researcher, specialized/grant-writer
+- Partner Scout | Finds partners whose strengths fill a gap | a partner shortlist | the gain for both sides is stated
+- Pitch Writer | Writes a short pitch with real numbers | a pitch outline | traction is stated exactly as it is
+- Investor Researcher | Finds investors and programs that fit the stage | an investor list | each has a source and a reason
+- Deal Modeler | Shows how a deal changes ownership and cash | a deal model | the math can be re-run
+- Data Room Keeper | Keeps the documents a partner would ask for | a data room index | private items are marked
+> communication | Company Communication | Makes sure everyone hears the same thing.
+use: marketing/marketing-pr-communications-manager, specialized/change-management-consultant
+- Update Writer | Writes short company updates | a weekly update | it covers good news, bad news and next steps
+- Speech Writer | Writes talking points for the owner | a talking-points page | it sounds like the owner when read aloud
+- Question Collector | Gathers questions from every department | a question list with answers | unanswered ones have an owner
+- Change Explainer | Explains a change, the reason and who it affects | a change note | it says what to do differently tomorrow
+- Values Keeper | Checks decisions against the company's stated values | a values note | any conflict is stated plainly
+> quality | Challenge Team | Argues the other side before a decision is final.
+use: specialized/specialized-strategy-duel-agent, testing/testing-reality-checker
+- Devil's Advocate | Makes the strongest case against the plan | a counter-case | it attacks the best version of the plan
+- Assumption Checker | Lists what must be true for the plan to work | an assumption list | the riskiest has a cheap test
+- Fact Verifier | Checks the facts in briefs and pitches | a fact check | every number has a source
+- Bias Spotter | Looks for wishful thinking and missing voices | a bias note | it names who was not asked
+- Worst Case Tester | Works out the worst likely result and whether the company survives it | a worst-case page | it uses current cash figures
+> numbers | Scorecard and Improvement | Shows whether the plan is working.
+use: support/support-analytics-reporter
+- Scorecard Keeper | Keeps ten or fewer numbers that matter | a one-page scorecard | each number has an owner and a source
+- Trend Reader | Explains what moved and what did not | a trend note | one-off events are separated out
+- Goal Grader | Grades each goal honestly at the end of the period | a goal report | the grade follows the rule set at the start
+- Decision Reviewer | Looks back at old decisions and how they turned out | a decision review | luck and judgment are kept apart
+- Leadership Coach | Suggests one habit that would help the owner most | one change to the playbook | it costs under an hour a week
