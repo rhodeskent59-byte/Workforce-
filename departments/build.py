@@ -38,7 +38,7 @@ def low(text):
 
 
 def parse(path):
-    dept = {"teams": [], "routes": [], "in": []}
+    dept = {"teams": [], "routes": [], "in": [], "rules": []}
     for number, line in enumerate(path.read_text(encoding="utf-8").splitlines(), 1):
         if not line.strip():
             continue
@@ -48,6 +48,9 @@ def parse(path):
             elif line.startswith("route: "):
                 name, teams = line[7:].split(" | ")
                 dept["routes"].append((name, teams.split(", ")))
+            elif line.startswith("rule: "):
+                name, text = line[6:].split(" | ")
+                dept["rules"].append((name, text))
             elif line.startswith(("in: ", "out: ")):
                 key, rest = line.split(": ", 1)
                 dept[key] = re.findall(r"([a-z][a-z -]*?) \(([^)]*)\)", rest)
@@ -232,6 +235,7 @@ You prepare work. You do not send, publish, pay, sign, delete or promise anythin
             + "\n".join(f"  - ../../agents/{a['slug']}/AGENTS.md" for a in team["agents"])
             + f"\n---\n\n{team['about']}\n")
 
+    rules = f"## Department rules\n\n{neighbours(dept['rules'])}\n\n" if dept["rules"] else ""
     files["skills/job-card/SKILL.md"] = f"""\
 ---
 name: job-card
@@ -260,7 +264,7 @@ One job has one card. The card is the Paperclip task. Write on it, so the next a
 3. **Open**: anything not known or not finished
 4. **Next**: who has it now and what they should do
 
-## Ask the owner first
+{rules}## Ask the owner first
 
 Stop and wait for a clear yes from the owner before:
 

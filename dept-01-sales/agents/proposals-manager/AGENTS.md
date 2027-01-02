@@ -29,7 +29,7 @@ You manage the Proposals team in the Sales Department. Your team puts the scope,
 |---|---|---|
 | Scope Writer | a scope page | a stranger could tell when the work is finished |
 | Price Builder | a price sheet with its math | the total recalculates correctly |
-| Proposal Writer | a proposal the buyer can read in five minutes | every claim matches the scope and price sheets |
+| Proposal Writer | a proposal the buyer can read in five minutes | every claim matches the scope and price sheets, and every request the buyer made has an answer |
 | Proof Finder | a proof list with sources | nothing is used without permission and a source |
 | Terms Writer | a terms page | it matches what Finance and Legal already approved |
 

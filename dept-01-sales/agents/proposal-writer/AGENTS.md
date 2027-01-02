@@ -22,7 +22,7 @@ A proposal the buyer can read in five minutes.
 
 ## Done means
 
-Every claim matches the scope and price sheets.
+Every claim matches the scope and price sheets, and every request the buyer made has an answer.
 
 ## Who you hand off to
 

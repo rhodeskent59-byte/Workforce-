@@ -1,7 +1,12 @@
 # 01-sales | Sales | Turns strangers into paying customers, honestly and on the record.
 out: operations (the signed scope), finance (price and payment terms), customer-service (what was promised), marketing (buyer questions and objections), leadership (what buyers say), legal (deals and terms), research-and-development (lost-deal reasons)
-yes: sending any message to a new person | any price below the price list | any promise about dates or results | accepting or signing a deal
+yes: sending any message to a new person, except the department safety message | any price below the price list | any promise about dates or results | accepting or signing a deal
 never: make up customers, results or reviews | message someone who said stop | hide a limit of the product
+rule: Danger comes first | If someone tells us about a gas smell, smoke, fire or anyone hurt, tell the Head of Sales at once. The Head of Sales sends that person the safety message below, word for word and one time, then tells the owner. This is the only message that does not wait for a yes. If there is no way to send it, tell the owner right away.
+rule: Safety message | "You told us about something that could be dangerous. If you smell gas, see smoke or fire, or anyone is hurt, get everyone out now. Don't touch switches or equipment, and don't use a phone until you are outside. Call 911 from a safe distance, and stay out until they say it is safe. If the problem has stopped, don't use that equipment until your gas company or a licensed technician has checked it. We can't inspect or repair it, so please don't wait for us."
+rule: Answer every request | List each thing the customer asked for and answer each one in the quote or proposal, even when the answer is no. If they ask us to match a price, say our listed price, or say the owner is deciding. Never leave it out.
+rule: Do-not-contact list | Check it before any message is drafted for sending. It is one Paperclip task named "Do not contact". If it does not exist yet, the Lead Desk Manager starts it empty and asks the owner who belongs on it. Keep only a name and a contact on it, and never copy it to GitHub.
+rule: Names | Call people by the name they gave, or "they". Never guess he or she from a name.
 route: New inbound lead | lead-desk, discovery, proposals, quality, closing, numbers
 route: Cold outreach batch | lead-desk, prospecting, outreach, quality, numbers
 route: Stuck deal | lead-desk, discovery, closing, quality, numbers
@@ -38,7 +43,7 @@ use: sales/sales-discovery-coach, sales/sales-engineer
 use: sales/sales-proposal-strategist, specialized/specialized-pricing-analyst
 - Scope Writer | Writes what is included, what is not and what the customer must supply | a scope page | a stranger could tell when the work is finished
 - Price Builder | Builds the price from the price list, the hours and the costs | a price sheet with its math | the total recalculates correctly
-- Proposal Writer | Turns the problem, scope and price into a short proposal | a proposal the buyer can read in five minutes | every claim matches the scope and price sheets
+- Proposal Writer | Turns the problem, scope and price into a short proposal | a proposal the buyer can read in five minutes | every claim matches the scope and price sheets, and every request the buyer made has an answer
 - Proof Finder | Finds real evidence that supports the proposal | a proof list with sources | nothing is used without permission and a source
 - Terms Writer | Drafts payment, change and cancellation terms in plain words | a terms page | it matches what Finance and Legal already approved
 > closing | Closing | Gets a clear yes or no and hands the deal over clean.

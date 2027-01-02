@@ -17,7 +17,7 @@ The Head of Sales opens a job card and picks a route. Only the teams on the rout
 
 ## What needs the owner's yes
 
-- Sending any message to a new person
+- Sending any message to a new person, except the department safety message
 - Any price below the price list
 - Any promise about dates or results
 - Accepting or signing a deal
