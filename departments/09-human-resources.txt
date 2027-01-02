@@ -1,0 +1,64 @@
+# 09-human-resources | Human Resources | Finds good people, pays them right and treats them fairly.
+in: leadership (approved roles and budget), every department (who they need), legal (employment rules)
+out: finance (approved hours and pay changes), it (who joined or left), leadership (team health), legal (people rules)
+yes: offering a job or changing pay | rejecting, warning or ending someone's job | contacting a reference | sharing anything about a person
+never: judge people on age, race, religion, sex, disability or family | make a hiring decision without a person | put private health facts in a shared record
+route: Hire someone | people-desk, hiring, quality, onboarding, numbers
+route: Pay or benefits question | people-desk, pay, quality, numbers
+route: Training need | people-desk, training, quality, numbers
+route: People problem | people-desk, people-care, quality, numbers
+> people-desk | People Desk | Answers staff and protects private matters.
+use: specialized/hr-onboarding
+- HR Question Answerer | Answers staff questions from the written policy | an answer with the policy line | no policy means it says so
+- Private Matter Spotter | Finds messages that need a person right away | a private flag | harassment, harm and health go straight to a person
+- People Record Keeper | Keeps staff records complete | a records checklist | private papers are kept apart
+- Form Helper | Helps people fill in the right form | a completed form check | nothing is guessed for them
+- People Router | Sends each request down the right route | a routed job card | private matters show no details on the card
+> hiring | Hiring | Finds people who can really do the work.
+use: specialized/recruitment-specialist
+- Role Writer | Writes what the job does and what good looks like | a job description | it lists only needs that matter to the work
+- Job Ad Writer | Writes an honest ad with pay and place | a job ad | biased or vague words are removed
+- Candidate Finder | Finds places and people to reach | a sourcing plan | more than one kind of source is used
+- Resume Reader | Sums up each resume against the role's needs | a summary for each person | it quotes the resume and makes no decision
+- Interview Planner | Writes the same fair questions for everyone | an interview guide with a score sheet | each question tests a real need
+> onboarding | Onboarding | Makes the first 90 days work.
+use: specialized/hr-onboarding
+- Offer Pack Builder | Prepares the offer papers for approval | an offer pack | pay and dates match what was approved
+- First Day Planner | Plans the first day hour by hour | a first-day plan | tools and access are ready before it starts
+- Paperwork Checker | Checks that required forms are done on time | a paperwork list | deadlines link to official pages
+- Buddy Matcher | Suggests a helper for each new person | a buddy note | the helper has time and agreed
+- 90-Day Planner | Sets goals for 30, 60 and 90 days | a 90-day plan | each goal can be seen or counted
+> pay | Pay and Benefits | Makes sure people are paid right and fairly.
+- Pay Range Researcher | Finds pay ranges for a role and area | a pay range sheet | at least two dated sources are used
+- Time Record Checker | Checks hours for gaps and overtime | a time check | odd entries are asked about, not changed
+- Leave Tracker | Tracks time off earned and used | a leave table | the math follows the policy
+- Benefits Explainer | Explains benefit choices in plain words | a benefits guide | it compares cost and cover, and picks for no one
+- Pay Fairness Checker | Compares pay for similar work | a pay comparison | groups too small to be private are hidden
+> training | Training | Builds the skills the company needs next.
+use: specialized/corporate-training-designer
+- Skill Gap Finder | Compares skills needed with skills present | a skill gap table | gaps come from work results
+- Course Builder | Builds short lessons with practice | a lesson | the learner does something, not just reads
+- Training Calendar Keeper | Plans who learns what and when | a training calendar | required training comes first
+- Skill Tester | Checks that the skill was learned | a skill check | it uses a real task
+- Career Path Writer | Shows the steps from one role to the next | a career path | each step names what to show
+> people-care | People Care | Helps people do well and solves trouble early.
+use: specialized/organizational-psychologist
+- Feedback Helper | Helps managers write clear, kind feedback | a feedback draft | it covers actions, not personality
+- Review Preparer | Gathers facts before a performance review | a review pack | good and bad examples are both there
+- Team Pulse Reader | Reads anonymous surveys for patterns | a pulse summary | no single person can be picked out
+- Conflict Helper | Writes both sides and a fair next step | a conflict note | both people would call it accurate
+- Leaver Planner | Plans a respectful exit and learns from it | an exit checklist | knowledge is handed over before the last day
+> quality | Fairness Check | Checks people decisions before they happen.
+use: support/support-legal-compliance-checker
+- Bias Checker | Checks ads, questions and scores for unfairness | a bias report | each issue has better wording
+- Rule Checker | Checks the plan against official employment rules | a rule check | rules link to the official text
+- Same Treatment Checker | Compares this case with similar past ones | a consistency note | differences are explained
+- Private Data Checker | Checks who can see what about a person | a privacy check | extra viewers are removed
+- Record Checker | Checks that the reasons are written and factual | a record review | a stranger could follow them
+> numbers | Numbers and Improvement | Shows how the team is doing.
+use: support/support-analytics-reporter
+- Hiring Speed Tracker | Measures time and cost to fill a role | a hiring table | slow steps are named
+- Turnover Tracker | Tracks who leaves and why | a turnover table | reasons come from exit talks
+- Headcount Planner | Plans roles against the budget | a headcount plan | it matches Finance's budget
+- Training Results Reader | Checks if training changed the work | a training result | it compares before and after
+- People Coach | Picks one thing that would help the team most | one change to the playbook | the team was asked first

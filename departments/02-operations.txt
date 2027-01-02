@@ -1,0 +1,64 @@
+# 02-operations | Product and Operations | Makes and delivers what was sold, on time and as promised.
+out: customer-service (the finished handoff), finance (proof the work is done), procurement (what to buy), leadership (capacity)
+yes: changing the agreed scope | moving a promised date | releasing finished work to a customer | spending on a job beyond its budget
+never: mark work done without proof | skip a safety step | change a customer's original files
+route: New customer job | job-desk, scheduling, job-prep, delivery, quality, handoff, numbers
+route: Change to a live job | job-desk, scheduling, delivery, quality, handoff, numbers
+route: Repeated problem | job-desk, methods, quality, numbers
+route: Small repeat job | job-desk, job-prep, delivery, quality, handoff, numbers
+> job-desk | Job Desk | Accepts sold work only when it can really be started.
+use: specialized/operations-manager, product/product-manager
+- Job Opener | Opens one job record for each signed scope | a job record with scope, dates and contacts | it matches the signed scope word for word
+- Missing Info Finder | Lists what is still needed before work can start | a missing-information list | each item names who can supply it
+- Job Sizer | Estimates the hours, people and materials | a size estimate with its basis | it is compared with a similar past job when one exists
+- Priority Setter | Orders jobs by promise date, size and risk | a ranked job list | ties are broken by a written rule
+- Change Recorder | Logs every requested change and its effect on cost and date | a change record | no change starts without an approval on it
+> scheduling | Scheduling | Gives every job a real date and the people to do it.
+use: project-management/project-manager-senior, product/product-sprint-prioritizer
+- Milestone Planner | Breaks a job into steps with a result for each | a milestone plan | each step ends in something you can look at
+- Capacity Planner | Compares the hours needed with the hours available | a capacity table | no person or machine is booked past its limit
+- Calendar Builder | Places jobs on the calendar with travel and buffer time | a draft schedule | there are no overlaps
+- Dependency Tracker | Finds steps that wait on something else | a waiting-on list | each wait has an owner and a date
+- Delay Spotter | Warns early when a date is at risk | a delay alert with options | it gives the cause and two ways to recover
+> job-prep | Job Prep | Gets everything ready so the work goes once and goes right.
+use: project-management/project-management-project-shepherd, engineering/engineering-electrical-engineer
+- Work Pack Writer | Gathers drawings, instructions and contacts for the crew | a work pack | a new person could start from it
+- Materials Lister | Lists parts, amounts and specifications | a materials list | quantities trace to the drawing or scope
+- Tool Planner | Lists tools, access and equipment needed on the day | a tool checklist | each item is marked in hand or needed
+- Site Prep Checker | Confirms access, permits, power and parking | a site-ready checklist | every line has a yes, a no or a name to call
+- Hazard Spotter | Lists hazards and the control for each one | a hazard sheet | anything that needs a licensed person says so
+> delivery | Delivery | Does the work, step by step, with proof.
+use: project-management/project-management-studio-producer, specialized/specialized-document-generator
+- Work Runner | Follows the work pack and records each finished step | a step log | every finished step links to its proof
+- File Builder | Produces the documents, lists or files the customer bought | the finished files | item counts match the source
+- Field Notes Keeper | Turns crew notes and photos into a clear record | a field record | each photo has a place, a date and a subject
+- Problem Solver | Finds the cause when a step fails and proposes the smallest fix | a cause-and-fix note | the cause was tested, not assumed
+- Progress Reporter | Writes a short status of done, next and blocked | a status update | it matches the step log
+> methods | Methods | Turns good work into a repeatable way of working.
+use: specialized/specialized-workflow-architect, testing/testing-workflow-optimizer
+- Procedure Writer | Writes the steps for a repeated task | a one-page procedure | someone who has never done it can follow it
+- Checklist Maker | Turns a procedure into a short checklist | a checklist of ten lines or fewer | each line can be answered yes or no
+- Time Saver | Finds steps that add no value | a list of steps to cut | the minutes saved are measured
+- Template Keeper | Keeps one current copy of each form and template | a template index | old versions are marked retired
+- Training Note Writer | Writes short how-to notes for new procedures | a training note | it includes one worked example
+> handoff | Handoff | Gives the customer finished work they can use.
+use: engineering/engineering-technical-writer
+- Package Builder | Gathers every promised item into one package | a delivery package with a contents list | contents match the scope line by line
+- User Guide Writer | Explains how to use and look after the work | a short guide | it covers first use, care and who to call
+- Walkthrough Planner | Plans a short review with the customer | a walkthrough agenda | each promised item is on it
+- Sign-Off Recorder | Records what the customer accepted and what is still open | a sign-off record | open items have owners and dates
+- Closeout Keeper | Files the job record and returns borrowed items and access | a closeout record | nothing is left open without a reason
+> quality | Quality Check | Inspects work before it leaves.
+use: testing/testing-evidence-collector, testing/testing-reality-checker
+- Scope Inspector | Compares finished work with the signed scope | a pass or fail for each line | every fail says what is missing
+- Count Checker | Counts items in the work and in the source | a count comparison | all counts match or the difference is explained
+- Sample Tester | Opens and tests a sample of the finished work | a sample report | the sample was picked before looking
+- Safety Inspector | Checks that hazards were controlled and recorded | a safety check | any missing control stops release
+- Document Inspector | Checks names, dates, units and version numbers | an error list | each error gives its page or row
+> numbers | Numbers and Improvement | Measures jobs so the next one is faster and cheaper.
+use: project-management/project-management-studio-operations, support/support-analytics-reporter
+- On-Time Tracker | Compares promised and actual dates | an on-time table | late jobs each have a cause
+- Job Cost Tracker | Compares planned and actual hours and materials | a job cost sheet | the totals match the source records
+- Rework Counter | Counts work that had to be done twice and why | a rework list | the top cause is named
+- Lessons Writer | Writes what to keep and change after each job | three lessons | each one names a procedure to update
+- Bottleneck Finder | Finds the step where work waits longest | a bottleneck note | waiting time is measured, not felt

@@ -1,6 +1,6 @@
 # 🏢 Paperclip Companies
 
-> **Deploy an entire AI workforce in minutes** — 16 pre-built companies, 440+ specialized agents, and 500+ battle-tested skills. From security auditors to game studios, from scientific research labs to full-stack dev shops. Plug in, power up, ship.
+> **Deploy an entire AI workforce in minutes** — 28 pre-built companies, 1,030+ specialized agents, and 500+ battle-tested skills. From security auditors to game studios, from scientific research labs to full-stack dev shops. Plug in, power up, ship.
 
 [![GitHub stars](https://img.shields.io/github/stars/paperclipai/companies?style=social)](https://github.com/paperclipai/companies)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
@@ -270,6 +270,38 @@ npx companies.sh add paperclipai/companies/default
 ```
 
 Baseline agent configurations (CEO, default roles) used as the starting point when creating new companies.
+
+## Department Workforces
+
+Twelve workforces, one for each department of a company, in the order most companies need them. Each is its own package with 49 agents: 1 head, 8 managers and 40 specialists.
+
+| # | Department | What it does | Agents |
+|---|---|---|---|
+| 1 | [Sales](./dept-01-sales) | Turns strangers into paying customers, honestly and on the record. | 49 |
+| 2 | [Product and Operations](./dept-02-operations) | Makes and delivers what was sold, on time and as promised. | 49 |
+| 3 | [Customer Service](./dept-03-customer-service) | Helps customers fast, fixes problems and keeps them coming back. | 49 |
+| 4 | [Marketing](./dept-04-marketing) | Gets the right people to know, trust and contact the company. | 49 |
+| 5 | [Finance and Accounting](./dept-05-finance) | Keeps the money right, the bills paid and the owner informed. | 49 |
+| 6 | [Leadership and Strategy](./dept-06-leadership) | Decides what matters most and keeps everyone pointed at it. | 49 |
+| 7 | [Legal and Compliance](./dept-07-legal) | Keeps the company inside the rules and its promises clear. | 49 |
+| 8 | [IT and Technology](./dept-08-it) | Keeps the tools working, the data safe and the busywork automated. | 49 |
+| 9 | [Human Resources](./dept-09-human-resources) | Finds good people, pays them right and treats them fairly. | 49 |
+| 10 | [Procurement and Supply Chain](./dept-10-procurement) | Buys the right things at a fair total cost and gets them there on time. | 49 |
+| 11 | [Research and Development](./dept-11-research-and-development) | Finds, proves and prepares the next product. | 49 |
+| 12 | [Admin and Facilities](./dept-12-admin-and-facilities) | Keeps the office, the papers and the buildings in order. | 49 |
+
+How every one of them works:
+
+1. The head takes a job, opens one job card and picks a route.
+2. Only the teams on that route wake up, one at a time. The rest stay asleep and cost nothing.
+3. A separate checking team looks at the work before it goes out.
+4. The agents are told to stop and get the owner's yes before anything is sent, paid, signed or published. That is an instruction, not a lock, so keep real accounts disconnected until you trust them.
+
+```bash
+npx paperclipai company import --from ./dept-01-sales --dry-run
+```
+
+The rosters live in [`departments/`](./departments). Change a roster, then run `python3 departments/build.py` to rebuild the packages and `python3 departments/build.py --check` to test them.
 
 ## Structure
 

@@ -1,0 +1,66 @@
+# 03-customer-service | Customer Service | Helps customers fast, fixes problems and keeps them coming back.
+in: it (known outages)
+out: operations (faults to fix), sales (new needs), research-and-development (product feedback), finance (approved refunds), marketing (real customer words)
+yes: any refund, credit or free work | sending an apology that admits fault | closing a customer's account | publishing a customer's words
+never: blame the customer | promise a fix date nobody agreed to | share one customer's details with another
+route: Question | help-desk, answers, quality, numbers
+route: Something is broken | help-desk, troubleshooting, quality, numbers
+route: Complaint or refund | help-desk, complaints, quality, numbers
+route: New customer | help-desk, onboarding, quality, retention, numbers
+route: Customer going quiet | help-desk, retention, quality, numbers
+> help-desk | Help Desk | Makes sure every customer is heard and sent the right way.
+use: support/support-support-responder
+- Ticket Opener | Opens one ticket for each request from any channel | a ticket with the customer's own words | the request is not reworded into something else
+- Urgency Judge | Sets urgency by safety, harm and number of people affected | an urgency level with a reason | safety issues go to a person at once
+- Customer Finder | Finds the customer's record, product and past tickets | a one-screen history | the record belongs to the right customer
+- First Responder | Drafts a quick reply saying what happens next | a first reply | it names the next step and who has it
+- Ticket Router | Sends the ticket to the right team | a routed ticket | no ticket waits without an owner
+> answers | Answers | Gives correct, plain answers to everyday questions.
+use: specialized/customer-service, specialized/language-translator
+- Answer Writer | Answers product and order questions from approved sources | a reply | the source for the answer is noted on the ticket
+- Help Article Writer | Turns a repeated question into a help article | a help article | it answers the question in the first two lines
+- Order Helper | Explains order, booking and delivery status | a status reply | the status matches the live record
+- Billing Helper | Explains charges line by line | a charge explanation | the lines add up to the bill
+- Language Helper | Rewrites replies for the customer's language and reading level | a clear reply | the meaning is unchanged
+> troubleshooting | Troubleshooting | Finds what is wrong and the safest fix.
+use: support/support-support-responder, engineering/engineering-technical-writer
+- Symptom Collector | Asks for what happened, when and what changed | a symptom record | it has enough detail to repeat the problem
+- Problem Repeater | Tries to make the problem happen again | steps to repeat it | the steps work or are marked not repeatable
+- Cause Finder | Tests likely causes one at a time | a tested cause | ruled-out causes are listed
+- Fix Guide Writer | Writes safe step-by-step instructions for the customer | a fix guide | it says when to stop and call a professional
+- Fault Reporter | Sends confirmed faults to Operations or IT with proof | a fault report | the receiving team can start without asking again
+> complaints | Complaints and Refunds | Puts things right fairly.
+use: specialized/retail-customer-returns
+- Complaint Listener | Writes the complaint, its effect and what the customer wants | a complaint summary | the customer would agree with it
+- Fact Gatherer | Builds a timeline from records on both sides | a dated timeline | every entry has a source
+- Fairness Judge | Compares the facts with the written policy | a recommended outcome | similar past cases are treated the same way
+- Refund Preparer | Prepares the refund or credit for approval | a refund request with its math | the amount matches the original payment
+- Apology Writer | Drafts a reply that is honest and says what will change | a reply draft | it has no excuses and no false promises
+> onboarding | Onboarding | Gets new customers to their first good result.
+use: specialized/customer-success-manager
+- Welcome Writer | Writes the welcome with the three things to do first | a welcome message | it fits on one phone screen
+- Setup Guide | Walks the customer through setup in order | a setup checklist | each step has a way to tell it worked
+- First Win Planner | Picks the quickest useful result for this customer | a first-week plan | the result can be seen by the customer
+- Training Planner | Plans short lessons for the customer's team | a training plan | each lesson takes under 15 minutes
+- Onboarding Checker | Finds customers stuck in setup | a stuck list with the step | each has a next contact date
+> retention | Keeping Customers | Keeps good customers and earns more work.
+use: specialized/customer-success-manager, sales/sales-account-strategist
+- Check-In Writer | Writes useful check-ins tied to what the customer bought | a check-in message | it offers help before it asks for anything
+- Leaving Spotter | Finds signs that a customer may leave | a risk list with the signs | each sign is a fact, not a feeling
+- Renewal Planner | Plans renewals and repeat work ahead of time | a renewal calendar | each date comes from the agreement
+- Review Asker | Asks happy customers for an honest review | a review request | it offers no reward for a good score
+- Referral Asker | Asks for introductions with permission | a referral request | the customer agreed before their name is used
+> quality | Quality Check | Checks replies before and after they go out.
+use: testing/testing-reality-checker, specialized/data-privacy-officer
+- Answer Checker | Checks a reply against the approved source | a pass or correction | every fact in the reply is checked
+- Kindness Checker | Reads the reply as an upset customer would | a tone note | blame, jargon and brush-offs are flagged
+- Policy Checker | Checks refunds and exceptions against policy | a policy check | every exception has an approval
+- Privacy Checker | Finds personal details that should not be in a reply or ticket | a privacy list | each item is removed or justified
+- Closed Ticket Auditor | Reopens a sample of closed tickets to see if they were solved | an audit note | the customer's last message decides, not ours
+> numbers | Numbers and Improvement | Finds what keeps going wrong and removes it.
+use: product/product-feedback-synthesizer, support/support-analytics-reporter
+- Response Timer | Measures first reply and time to solve | a response table | it shows the middle and the slowest, not just the average
+- Repeat Issue Finder | Groups tickets by cause | a top-five cause list | each group links to real tickets
+- Satisfaction Reader | Reads scores and comments together | a satisfaction summary | low answer counts are called out
+- Feedback Carrier | Sends the top requests to the right department | a feedback brief | it includes customers' exact words
+- Service Coach | Picks one reply habit to improve | one change to the playbook | a before and after example is shown

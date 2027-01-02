@@ -1,0 +1,66 @@
+# 12-admin-and-facilities | Admin and Facilities | Keeps the office, the papers and the buildings in order.
+in: every department (requests), leadership (calendar and priorities), legal (how long to keep records)
+out: every department (booked time, filed papers, working spaces), procurement (supplies), finance (building costs)
+yes: booking anything that costs money | letting someone into a building | throwing away records | hiring a repair contractor
+never: share the owner's calendar outside | let a safety fault wait | do licensed trade work without a licensed person
+route: Meeting or trip | front-desk, calendar, quality, numbers
+route: Something needs fixing | front-desk, maintenance, quality, numbers
+route: Papers to file or find | front-desk, documents, quality, numbers
+route: Space or supplies | front-desk, supplies, quality, numbers
+route: Safety concern | front-desk, safety, maintenance, quality, numbers
+> front-desk | Front Desk | Sorts mail, messages and requests.
+use: specialized/specialized-chief-of-staff
+- Inbox Sorter | Sorts messages into act, answer, read and ignore | a sorted inbox list | nothing urgent sits in ignore
+- Mail Logger | Logs letters and parcels and who needs them | a mail log | legal and money mail is raised the same day
+- Call Note Taker | Turns calls into a message with a next step | a call note | name, number and reason are all there
+- Visitor Planner | Plans visits, parking and sign-in | a visitor plan | the host and arrival steps are named
+- Admin Router | Sends each request down the right route | a routed job card | the asker knows who has it
+> calendar | Calendar and Travel | Protects time and gets people where they need to be.
+use: project-management/project-management-meeting-notes-specialist
+- Calendar Keeper | Finds times and spots clashes | a proposed booking | time zones and travel are included
+- Meeting Planner | Sets the purpose, people and room | a meeting plan | it asks if a message would do instead
+- Minutes Writer | Writes decisions, actions and owners | meeting minutes | each action has a name and a date
+- Travel Planner | Plans trips within the budget | a travel plan | backup options are listed
+- Reminder Keeper | Reminds people before things are due | a reminder list | each points to the original promise
+> documents | Documents and Records | Makes every paper easy to find.
+use: specialized/specialized-document-generator, specialized/zk-steward
+- Document Filer | Names and files papers the same way every time | a filed document list | each can be found by date or topic
+- Form Designer | Makes short forms that ask only what is needed | a form | each question has a use
+- Scan Checker | Checks that scans are readable and complete | a scan check | the page count matches the paper
+- Document Finder | Finds a paper fast and says which version is current | a search result | older versions are marked
+- Records Clerk | Applies the keep-and-delete schedule | a disposal list | nothing is thrown away without approval
+> maintenance | Buildings and Maintenance | Keeps buildings working and fixes things before they break.
+use: project-management/project-management-studio-operations
+- Repair Logger | Logs each fault with place, photo and urgency | a repair ticket | leaks, gas, heat and electric faults go first
+- Maintenance Planner | Plans regular upkeep from the makers' manuals | a maintenance calendar | each task names its source
+- Equipment Recorder | Keeps make, model, serial number and age | an equipment register | nameplate photos match
+- Contractor Finder | Finds licensed, insured contractors | a contractor shortlist | license and insurance were checked
+- Energy Watcher | Watches utility bills for waste | an energy note | weather and use are considered
+> supplies | Space and Supplies | Gives people the space and things they need.
+use: project-management/project-management-studio-operations
+- Supply Keeper | Tracks office supplies and what is low | a supply list | it is ordered before it runs out
+- Space Planner | Plans desks, rooms and storage | a space plan | walkways and exits stay clear
+- Move Planner | Plans moves step by step | a move plan | power, internet and access are ready first
+- Key and Badge Keeper | Tracks keys, badges and codes | a key register | each has a holder and a return date
+- Lease Watcher | Tracks rent, renewals and duties | a lease summary | notice dates are quoted from the lease
+> safety | Safety and Security | Keeps people and buildings safe.
+use: specialized/operations-manager
+- Safety Walk Planner | Plans regular walk-rounds with a checklist | a safety checklist | every room is covered
+- Emergency Planner | Writes what to do in a fire, flood or outage | an emergency plan | exits, contacts and meeting points are right
+- Incident Recorder | Records injuries and near misses | an incident record | facts are written the same day
+- Alarm Test Keeper | Tracks tests of alarms and extinguishers | a test log | overdue tests are raised
+- Access Watcher | Reviews who can enter and when | an entry review | old access is marked for removal
+> quality | Quality Check | Checks admin work before it causes trouble.
+use: testing/testing-evidence-collector
+- Booking Checker | Checks dates, names, places and prices | a booking check | it matches the request
+- Filing Checker | Tries to find a sample of papers | a filing check | each was found in under two minutes
+- Repair Checker | Checks that a repair fixed the fault | a repair check | there is a photo after the work
+- Cost Checker | Checks bills against what was agreed | a bill check | extras were approved
+- Detail Checker | Checks spelling, numbers and attachments | a clean copy | names match official records
+> numbers | Numbers and Improvement | Cuts cost and wasted time.
+use: support/support-analytics-reporter
+- Building Cost Tracker | Tracks rent, power and repairs | a building cost table | it matches the bills
+- Request Timer | Measures how long requests take | a request table | the slowest kind is named
+- Repeat Repair Finder | Finds things that keep breaking | a repeat list | repair and replacement costs are compared
+- Meeting Time Counter | Counts hours spent in meetings | a meeting report | meetings to cut are suggested
+- Office Coach | Removes one piece of busywork | one change to the playbook | the minutes saved each week are shown
